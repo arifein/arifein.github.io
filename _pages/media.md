@@ -39,6 +39,8 @@ author_profile: true
 **Knowledge Lab event at Sixth meeting of the Conference of the Parties to the Minamata Convention on Mercury (COP-6)**, Geneva, 2025, “From Science to Policy – Integrating Data for the First Effectiveness Evaluation” \[[recording](https://www.youtube.com/watch?v=IAUZDAd-kGc)]
 
 ## Blog posts
+**The Conversation**, 2026, "Los posibles efectos del calentamiento global en el ciclo del mercurio" \[[blog](https://theconversation.com/los-posibles-efectos-del-calentamiento-global-en-el-ciclo-del-mercurio-294640)]
+
 **Kudos Research Showcase**, 2024, "Declining atmospheric mercury concentrations over the last two decades" \[[blog](https://link.growkudos.com/1e9gcl7r8qo)]
 
 **SpringerNature Behind the Paper**, 2021, "From air pollution to your plate: declining atmospheric nutrient inputs to agricultural soils" \[[blog](https://communities.springernature.com/posts/from-air-pollution-to-your-plate-declining-atmospheric-nutrient-inputs-to-agricultural-soils)]
