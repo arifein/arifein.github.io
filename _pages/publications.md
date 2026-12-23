@@ -24,7 +24,9 @@ OA pdf refers to Open Access PDF, when journal version is paywalled.
 1. E. M. Roy, **A. Feinberg**, J. Chen, T. Dlamini, J. A. Fisher, J. Powell, A. Dommergue, O. Magand, M. F. Andrade-Flores, J. Harnwell, J. Ward,  N. E. Selin. Variability-based constraints on regional gaseous elemental mercury fluxes, ESSOAR. \[[pdf](https://doi.org/10.22541/essoar.15003725/v1)] \[[data](https://doi.org/10.5281/zenodo.18329342)]
 
 **Peer-reviewed papers**
-1. J. H. Lee, Y. G. Kim, H. Lee, S. H. Lim, J. Savarino, A. Saiz-Lopez, J. E. Sonke, K. Kim, K.-T. Park, E. Jang, Y. Han, **A. Feinberg**, H. Angot, I. Bourgeois, S. Y. Kwon, 2026. Free tropospheric halogen oxidation drives mercury deposition in the Asia Pacific region, Communications Earth & Environment. \[[pdf](https://doi.org/10.1038/s43247-026-04144-0)]
+1. F. Wania, X. Yin, M. I. Quant, **A. Feinberg**, N. Szponar, B. A. Bergquist, B. Gevao, M. F. Andrade, B. H. Aristizabal, A. de Azevedo, C. E. Calleja-Amador, P. Chakraborty, D. C. Evers, F. Roa-Gutierrez, K. S. B. Miglioranza, C. I. Moreno R., K. Nason, B. Pokhrel, K. Pozo, N. E. Selin, L. Wang, Y. Zavala, Q. Zhang, X. Wang, G. Fillmann, 2026. Filling gaps in the global atmospheric monitoring of gaseous elemental mercury, Proceedings of the National Academy of Sciences, 123(52), e2607426123. \[[pdf](https://doi.org/10.1073/pnas.2607426123)]
+   
+1. J. H. Lee, Y. G. Kim, H. Lee, S. H. Lim, J. Savarino, A. Saiz-Lopez, J. E. Sonke, K. Kim, K.-T. Park, E. Jang, Y. Han, **A. Feinberg**, H. Angot, I. Bourgeois, S. Y. Kwon, 2026. Free tropospheric halogen oxidation drives mercury deposition in the Asia Pacific region, Communications Earth & Environment. \[[pdf](https://doi.org/10.1038/s43247-026-04144-0)] \[[data](https://doi.org/10.6084/m9.figshare.33470758)]
 
 1. **A. Feinberg**, A. Saiz-Lopez, 2026. Climate change reshapes the global mercury cycle, Science, 394 (6820), 168-169. \[[pdf](https://doi.org/10.1126/science.aeh7034)] \[[OA pdf](http://hdl.handle.net/10261/446816)]
    
